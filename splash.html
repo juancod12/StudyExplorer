@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cargando...</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column; 
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: #f4f6f9;
+      font-family: Arial, sans-serif;
+    }
+
+    .logo-container {
+      display: flex;
+      flex-direction: column; 
+      align-items: center;
+    }
+
+    .logo {
+      width: 330px; 
+      height: 150px;
+      margin-bottom: 2px;
+    }
+
+    h1 {
+      color: #0078d7;
+      animation: blink 1.2s infinite;
+      margin: 0;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0.5; }
+    }
+
+    #qr-screen {
+      display: none; /* oculto hasta que llegue un QR */
+    }
+    #init-screen {
+      display: flex; /* visible por defecto mientras busca sesión */
+      flex-direction: column;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- Vista de escaneo QR -->
+  <div id="qr-screen" class="logo-container">
+    <h1>Escanea el QR desde tu teléfono</h1>
+    <div id="qrcode"></div>
+  </div>
+
+  <!-- Vista de inicializando -->
+  <div id="init-screen" class="logo-container">
+    <img src="assets/img/logo.png" alt="Logo" class="logo">
+    <h1>Inicializando...</h1>
+  </div>
+
+  <script>
+    console.log("🚀 Splash cargado, iniciando cliente WhatsApp...");
+
+    const { ipcRenderer } = require("electron");
+    const { Client, LocalAuth } = require("whatsapp-web.js");
+    const qrcode = require("qrcode");
+
+    const qrScreen = document.getElementById("qr-screen");
+    const initScreen = document.getElementById("init-screen");
+    const qrContainer = document.getElementById("qrcode");
+
+    const client = new Client({
+      authStrategy: new LocalAuth(),
+      puppeteer: { headless: true }
+    });
+
+    // Siempre comienza mostrando "Inicializando..."
+    initScreen.style.display = "flex";
+    qrScreen.style.display = "none";
+
+    client.on("qr", (qr) => {
+      console.log("📲 Se recibió un QR nuevo");
+      initScreen.style.display = "none";
+      qrScreen.style.display = "flex";
+      qrContainer.replaceChildren();
+      qrcode.toCanvas(qr, { width: 250 }, (err, canvas) => {
+        if (err) {
+          console.error("❌ Error generando QR:", err);
+        } else {
+          qrContainer.appendChild(canvas);
+          console.log("✅ QR mostrado en pantalla");
+        }
+      });
+    });
+
+    client.on("ready", () => {
+      console.log("✅ Cliente listo, sesión encontrada o autenticada");
+      initScreen.style.display = "flex"; // se mantiene un momento
+      qrScreen.style.display = "none";
+
+      ipcRenderer.send("open-main");
+    });
+
+    client.on("authenticated", () => {
+      console.log("🔑 Autenticación exitosa");
+    });
+
+    client.on("auth_failure", (msg) => {
+      console.error("❌ Falló la autenticación:", msg);
+      // volvemos a mostrar inicializando para reintentar
+      initScreen.style.display = "flex";
+      qrScreen.style.display = "none";
+    });
+
+    client.on("disconnected", (reason) => {
+      console.warn("⚠️ Cliente desconectado:", reason);
+      // si se desconecta, que vuelva a pedir QR
+      initScreen.style.display = "none";
+      qrScreen.style.display = "flex";
+    });
+
+    client.initialize().then(() => {
+      console.log("🚀 Cliente inicializado, buscando sesión o generando QR...");
+    }).catch(err => {
+      console.error("❌ Error inicializando cliente:", err);
+    });
+
+  </script>
+</body>
+</html>

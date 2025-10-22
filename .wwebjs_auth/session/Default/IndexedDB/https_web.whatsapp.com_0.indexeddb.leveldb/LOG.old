@@ -1,0 +1,167 @@
+2025/10/17-10:40:58.402 3a3c Reusing MANIFEST D:\StudyExplrorer\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/17-10:40:58.414 3a3c Recovering log #176
+2025/10/17-10:40:58.524 3a3c Reusing old log D:\StudyExplrorer\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000176.log 
+2025/10/17-10:40:58.524 3a3c Delete type=2 #173
+2025/10/17-10:40:58.524 3a3c Delete type=2 #174
+2025/10/17-10:40:58.525 3a3c Delete type=2 #175
+2025/10/17-10:40:58.525 3a3c Delete type=2 #177
+2025/10/17-10:41:03.077 608 Level-0 table #183: started
+2025/10/17-10:41:03.103 608 Level-0 table #183: 1642836 bytes OK
+2025/10/17-10:41:03.105 608 Delete type=0 #176
+2025/10/17-10:41:03.106 608 Manual compaction at level-0 from '\x004\x00\x00\x00' @ 72057594037927935 : 1 .. '\x005\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/17-10:41:07.460 3a3c Compacting 1@1 + 3@2 files
+2025/10/17-10:41:07.732 3a3c Generated table #184@1: 57360 keys, 2217839 bytes
+2025/10/17-10:41:07.825 3a3c Generated table #185@1: 17197 keys, 2187634 bytes
+2025/10/17-10:41:07.850 3a3c Generated table #186@1: 5053 keys, 853509 bytes
+2025/10/17-10:41:07.850 3a3c Compacted 1@1 + 3@2 files => 5258982 bytes
+2025/10/17-10:41:07.852 3a3c compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/10/17-10:41:07.853 3a3c Delete type=2 #178
+2025/10/17-10:41:07.853 3a3c Delete type=2 #179
+2025/10/17-10:41:07.853 3a3c Delete type=2 #180
+2025/10/17-10:41:07.853 3a3c Delete type=2 #183
+2025/10/17-10:41:15.922 3a3c Level-0 table #188: started
+2025/10/17-10:41:15.954 3a3c Level-0 table #188: 1234780 bytes OK
+2025/10/17-10:41:15.957 3a3c Delete type=0 #182
+2025/10/17-10:41:16.078 608 Compacting 1@1 + 3@2 files
+2025/10/17-10:41:16.356 608 Generated table #189@1: 59736 keys, 2219158 bytes
+2025/10/17-10:41:16.446 608 Generated table #190@1: 15254 keys, 2183969 bytes
+2025/10/17-10:41:16.480 608 Generated table #191@1: 12737 keys, 1149395 bytes
+2025/10/17-10:41:16.480 608 Compacted 1@1 + 3@2 files => 5552522 bytes
+2025/10/17-10:41:16.481 608 compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/10/17-10:41:16.482 608 Delete type=2 #184
+2025/10/17-10:41:16.482 608 Delete type=2 #185
+2025/10/17-10:41:16.482 608 Delete type=2 #186
+2025/10/17-10:41:16.482 608 Delete type=2 #188
+2025/10/17-10:41:20.116 608 Level-0 table #193: started
+2025/10/17-10:41:20.148 608 Level-0 table #193: 1242877 bytes OK
+2025/10/17-10:41:20.150 608 Delete type=0 #187
+2025/10/17-10:41:20.164 608 Compacting 1@1 + 3@2 files
+2025/10/17-10:41:20.418 608 Generated table #194@1: 65562 keys, 2224891 bytes
+2025/10/17-10:41:20.486 608 Generated table #195@1: 13357 keys, 2171423 bytes
+2025/10/17-10:41:20.544 608 Generated table #196@1: 17961 keys, 1561263 bytes
+2025/10/17-10:41:20.544 608 Compacted 1@1 + 3@2 files => 5957577 bytes
+2025/10/17-10:41:20.547 608 compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/10/17-10:41:24.068 3d74 Level-0 table #198: started
+2025/10/17-10:41:24.105 3d74 Level-0 table #198: 1330630 bytes OK
+2025/10/17-10:41:24.108 3d74 Delete type=2 #189
+2025/10/17-10:41:24.108 3d74 Delete type=2 #190
+2025/10/17-10:41:24.108 3d74 Delete type=2 #191
+2025/10/17-10:41:24.108 3d74 Delete type=0 #192
+2025/10/17-10:41:24.108 3d74 Delete type=2 #193
+2025/10/17-10:41:24.187 3a3c Compacting 1@1 + 3@2 files
+2025/10/17-10:41:24.501 3a3c Generated table #199@1: 66079 keys, 2222202 bytes
+2025/10/17-10:41:24.613 3a3c Generated table #200@1: 13238 keys, 2171465 bytes
+2025/10/17-10:41:24.704 3a3c Generated table #201@1: 19083 keys, 1750607 bytes
+2025/10/17-10:41:24.704 3a3c Compacted 1@1 + 3@2 files => 6144274 bytes
+2025/10/17-10:41:24.706 3a3c compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/10/17-10:41:24.706 3a3c Delete type=2 #194
+2025/10/17-10:41:24.706 3a3c Delete type=2 #195
+2025/10/17-10:41:24.706 3a3c Delete type=2 #196
+2025/10/17-10:41:24.706 3a3c Delete type=2 #198
+2025/10/17-10:41:27.373 608 Level-0 table #203: started
+2025/10/17-10:41:27.409 608 Level-0 table #203: 1222497 bytes OK
+2025/10/17-10:41:27.412 608 Delete type=0 #197
+2025/10/17-10:41:27.669 608 Compacting 1@1 + 3@2 files
+2025/10/17-10:41:27.974 608 Generated table #204@1: 67738 keys, 2221165 bytes
+2025/10/17-10:41:28.052 608 Generated table #205@1: 11944 keys, 2165971 bytes
+2025/10/17-10:41:28.180 608 Generated table #206@1: 23679 keys, 2116832 bytes
+2025/10/17-10:41:28.181 608 Compacted 1@1 + 3@2 files => 6503968 bytes
+2025/10/17-10:41:28.183 608 compacted to: files[ 0 0 3 0 0 0 0 ]
+2025/10/17-10:41:28.183 608 Delete type=2 #199
+2025/10/17-10:41:28.183 608 Delete type=2 #200
+2025/10/17-10:41:28.183 608 Delete type=2 #201
+2025/10/17-10:41:28.183 608 Delete type=2 #203
+2025/10/17-10:41:31.652 3d74 Level-0 table #208: started
+2025/10/17-10:41:31.688 3d74 Level-0 table #208: 1317143 bytes OK
+2025/10/17-10:41:31.690 3d74 Delete type=0 #202
+2025/10/17-10:41:31.984 3d74 Compacting 1@1 + 3@2 files
+2025/10/17-10:41:32.232 3d74 Generated table #209@1: 71697 keys, 2223433 bytes
+2025/10/17-10:41:32.298 3d74 Generated table #210@1: 13515 keys, 2169986 bytes
+2025/10/17-10:41:32.393 3d74 Generated table #211@1: 21365 keys, 2187079 bytes
+2025/10/17-10:41:32.402 3d74 Generated table #212@1: 2908 keys, 150577 bytes
+2025/10/17-10:41:32.402 3d74 Compacted 1@1 + 3@2 files => 6731075 bytes
+2025/10/17-10:41:32.404 3d74 compacted to: files[ 0 0 4 0 0 0 0 ]
+2025/10/17-10:41:32.404 3d74 Delete type=2 #204
+2025/10/17-10:41:32.404 3d74 Delete type=2 #205
+2025/10/17-10:41:32.404 3d74 Delete type=2 #206
+2025/10/17-10:41:32.404 3d74 Delete type=2 #208
+2025/10/17-10:41:36.000 3a3c Level-0 table #214: started
+2025/10/17-10:41:36.039 3a3c Level-0 table #214: 1454308 bytes OK
+2025/10/17-10:41:36.042 3a3c Delete type=0 #207
+2025/10/17-10:41:36.063 3a3c Compacting 1@1 + 4@2 files
+2025/10/17-10:41:36.361 3a3c Generated table #215@1: 74220 keys, 2224673 bytes
+2025/10/17-10:41:36.436 3a3c Generated table #216@1: 13754 keys, 2169875 bytes
+2025/10/17-10:41:36.521 3a3c Generated table #217@1: 20834 keys, 2196948 bytes
+2025/10/17-10:41:36.540 3a3c Generated table #218@1: 5763 keys, 713039 bytes
+2025/10/17-10:41:36.540 3a3c Compacted 1@1 + 4@2 files => 7304535 bytes
+2025/10/17-10:41:36.542 3a3c compacted to: files[ 0 0 4 0 0 0 0 ]
+2025/10/17-10:41:36.542 3a3c Delete type=2 #209
+2025/10/17-10:41:36.542 3a3c Delete type=2 #210
+2025/10/17-10:41:36.542 3a3c Delete type=2 #211
+2025/10/17-10:41:36.542 3a3c Delete type=2 #212
+2025/10/17-10:41:36.542 3a3c Delete type=2 #214
+2025/10/17-10:41:40.997 3a3c Level-0 table #220: started
+2025/10/17-10:41:41.030 3a3c Level-0 table #220: 1316768 bytes OK
+2025/10/17-10:41:41.032 3a3c Delete type=0 #213
+2025/10/17-10:41:41.048 3a3c Compacting 1@1 + 4@2 files
+2025/10/17-10:41:41.301 3a3c Generated table #221@1: 79001 keys, 2228044 bytes
+2025/10/17-10:41:41.373 3a3c Generated table #222@1: 15332 keys, 2171453 bytes
+2025/10/17-10:41:41.451 3a3c Generated table #223@1: 20975 keys, 2200305 bytes
+2025/10/17-10:41:41.470 3a3c Generated table #224@1: 6037 keys, 969555 bytes
+2025/10/17-10:41:41.470 3a3c Compacted 1@1 + 4@2 files => 7569357 bytes
+2025/10/17-10:41:41.472 3a3c compacted to: files[ 0 0 4 0 0 0 0 ]
+2025/10/17-10:41:41.472 3a3c Delete type=2 #220
+2025/10/17-10:41:43.652 608 Level-0 table #226: started
+2025/10/17-10:41:43.680 608 Level-0 table #226: 2002753 bytes OK
+2025/10/17-10:41:43.682 608 Delete type=2 #215
+2025/10/17-10:41:43.682 608 Delete type=2 #216
+2025/10/17-10:41:43.682 608 Delete type=2 #217
+2025/10/17-10:41:43.682 608 Delete type=2 #218
+2025/10/17-10:41:43.682 608 Delete type=0 #219
+2025/10/17-10:41:43.701 608 Compacting 1@1 + 4@2 files
+2025/10/17-10:41:43.975 608 Generated table #227@1: 79903 keys, 2229033 bytes
+2025/10/17-10:41:44.055 608 Generated table #228@1: 15992 keys, 2175505 bytes
+2025/10/17-10:41:44.118 608 Generated table #229@1: 12305 keys, 2187300 bytes
+2025/10/17-10:41:44.170 608 Generated table #230@1: 14109 keys, 2140597 bytes
+2025/10/17-10:41:44.179 608 Generated table #231@1: 2656 keys, 85014 bytes
+2025/10/17-10:41:44.179 608 Compacted 1@1 + 4@2 files => 8817449 bytes
+2025/10/17-10:41:44.181 608 compacted to: files[ 0 0 5 0 0 0 0 ]
+2025/10/17-10:41:47.840 608 Level-0 table #233: started
+2025/10/17-10:41:47.879 608 Level-0 table #233: 1388184 bytes OK
+2025/10/17-10:41:47.881 608 Delete type=2 #221
+2025/10/17-10:41:47.881 608 Delete type=2 #222
+2025/10/17-10:41:47.881 608 Delete type=2 #223
+2025/10/17-10:41:47.881 608 Delete type=2 #224
+2025/10/17-10:41:47.881 608 Delete type=0 #225
+2025/10/17-10:41:47.882 608 Delete type=2 #226
+2025/10/17-10:41:47.940 608 Compacting 1@1 + 5@2 files
+2025/10/17-10:41:48.166 608 Generated table #234@1: 82896 keys, 2231618 bytes
+2025/10/17-10:41:48.290 608 Generated table #235@1: 17339 keys, 2176115 bytes
+2025/10/17-10:41:48.338 608 Generated table #236@1: 7921 keys, 2166057 bytes
+2025/10/17-10:41:48.421 608 Generated table #237@1: 16103 keys, 2167358 bytes
+2025/10/17-10:41:48.441 608 Generated table #238@1: 6527 keys, 529104 bytes
+2025/10/17-10:41:48.441 608 Compacted 1@1 + 5@2 files => 9270252 bytes
+2025/10/17-10:41:48.442 608 compacted to: files[ 0 0 5 0 0 0 0 ]
+2025/10/17-10:41:50.096 3d74 Level-0 table #240: started
+2025/10/17-10:41:50.122 3d74 Level-0 table #240: 1988446 bytes OK
+2025/10/17-10:41:50.124 3d74 Delete type=2 #227
+2025/10/17-10:41:50.124 3d74 Delete type=2 #228
+2025/10/17-10:41:50.124 3d74 Delete type=2 #229
+2025/10/17-10:41:50.124 3d74 Delete type=2 #230
+2025/10/17-10:41:50.124 3d74 Delete type=2 #231
+2025/10/17-10:41:50.124 3d74 Delete type=0 #232
+2025/10/17-10:41:50.124 3d74 Delete type=2 #233
+2025/10/17-10:41:50.132 3d74 Compacting 1@1 + 5@2 files
+2025/10/17-10:41:50.297 3d74 Generated table #241@1: 75687 keys, 2220847 bytes
+2025/10/17-10:41:50.409 3d74 Generated table #242@1: 26254 keys, 2187906 bytes
+2025/10/17-10:41:50.459 3d74 Generated table #243@1: 8625 keys, 2170270 bytes
+2025/10/17-10:41:50.518 3d74 Generated table #244@1: 15233 keys, 2156605 bytes
+2025/10/17-10:41:50.535 3d74 Generated table #245@1: 6608 keys, 289659 bytes
+2025/10/17-10:41:50.535 3d74 Compacted 1@1 + 5@2 files => 9025287 bytes
+2025/10/17-10:41:50.537 3d74 compacted to: files[ 0 0 5 0 0 0 0 ]
+2025/10/17-10:41:50.537 3d74 Delete type=2 #234
+2025/10/17-10:41:50.537 3d74 Delete type=2 #235
+2025/10/17-10:41:50.537 3d74 Delete type=2 #236
+2025/10/17-10:41:50.537 3d74 Delete type=2 #237
+2025/10/17-10:41:50.537 3d74 Delete type=2 #238
+2025/10/17-10:41:50.537 3d74 Delete type=2 #240
